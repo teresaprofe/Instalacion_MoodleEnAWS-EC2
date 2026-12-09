@@ -10,10 +10,9 @@
 6. [Parte C: instalar Moodle](#6-parte-c-instalar-moodle)
 7. [Parte D: verificación](#7-parte-d-verificación)
 8. [Lista de comprobación](#8-lista-de-comprobación)
-9. [Problemas frecuentes](#9-problemas-frecuentes)
-10. [Cierre del laboratorio](#10-cierre-del-laboratorio)
-11. [Entrega](#11-entrega)
-12. [Notas para el docente](#apéndice-notas-para-el-docente)
+9. [Cierre del laboratorio](#9-cierre-del-laboratorio)
+10. [Entrega](#10-entrega)
+
 
 ---
 
@@ -344,10 +343,14 @@ Ve a **Administración del sitio → Informes → Comprobaciones de estado** (o 
 
 ## 10. Entrega
 
-Entrega un documento en pdf con:
+A. Sube tu práctica a tu **GitHub** con todas las imágenes en la carpeta images.
+B. Además, sube a la entrega de la profesora en Moodle Centros un **documento en pdf** con:
 
-1. Las **10 capturas** numeradas y con un título descriptivo.
-2. Sube tu práctica a tu GitHub con todas las imágenes en la carpeta images. Añade el enlace al GitHub.   
-3. Una breve reflexión (5-8 líneas): ¿qué fue lo más difícil y cómo lo resolviste?
+1. Portada con el título, imagen, tu nombre y curso.
+2. Dentro del documento indicar los objetivos
+3. Añade el trabajo realizado con las **10 capturas** numeradas y con un título descriptivo.
+4. Añade el enlace al GitHub.
+5. Responde a las 2 preguntas de la práctica.
+6. Una breve reflexión (5-8 líneas): ¿qué fue lo más difícil y cómo lo resolviste?
 
 
